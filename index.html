@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio — Gohar Usman</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="image/mypic.jpeg" type="image/x-icon" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet" />
+
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="">Gohar Usman</a>
+        </div>
+        <div class="nav-menu" id="nav-menu">
+          <a href="#home" class="nav-link">Overview</a>
+          <a href="#about" class="nav-link">Bio</a>
+          <a href="#projects" class="nav-link">Work</a>
+          <a href="#contact" class="nav-link">Connect</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="home"
+      class="hero relative overflow-hidden min-h-screen flex items-center justify-center bg-gradient-to-br from-teal-500 to-amber-500 text-white"
+    >
+      <div
+        class="hero-content grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10"
+      >
+        <div class="hero-text text-center lg:text-left order-2 lg:order-2">
+          <h1
+            class="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold mb-4 opacity-0 animate-fade-left"
+          >
+            Hi, I'm
+            <span class="text-amber-400 drop-shadow-md">Gohar Usman</span>
+          </h1>
+          <p
+            class="text-lg sm:text-xl lg:text-2xl mb-4 opacity-0 animate-fade-left delay-[200ms]"
+          >
+            Frontend Developer & UX Enthusiast
+          </p>
+          <p
+            class="text-sm sm:text-base mb-6 lg:mb-8 opacity-0 animate-slideInLeft delay-[400ms] max-w-md mx-auto lg:mx-0"
+          >
+            I build sleek, scalable, and smart web applications using the latest
+            tech — from clean UIs to intelligent systems.
+          </p>
+          <div
+            class="flex flex-row gap-3 justify-center lg:justify-start opacity-0 animate-slideInLeft delay-[600ms]"
+          >
+            <a
+              href="#projects"
+              class="bg-teal-600 text-white font-semibold text-sm sm:text-base py-3 px-6 sm:px-8 rounded-md shadow-md hover:bg-teal-700 transition duration-200"
+            >
+              Explore Work
+            </a>
+            <a
+              href="#contact"
+              class="ml-2 bg-white text-teal-700 py-3 px-6 sm:px-8 rounded-md font-medium hover:bg-gray-100 transition duration-200"
+            >
+              Say Hello
+            </a>
+          </div>
+        </div>
+
+        <!--  Image Section -->
+        <div class="flex justify-center relative order-1 lg:order-1">
+          <div class="photo-frame max-w-xs sm:max-w-sm w-full p-3 sm:p-4">
+            <div class="photo-inner">
+              <img src="image/mypic.jpeg" alt="Profile" class="profile-photo" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div
+        class="scroll-indicator absolute bottom-4 left-1/2 transform -translate-x-1/2"
+      >
+        <div
+          class="scroll-arrow w-6 h-10 border-2 border-white rounded-full flex justify-center items-start p-1 animate-bounce"
+        >
+          <div class="w-2 h-2 bg-white rounded-full"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about bg-gray-100 py-12 sm:py-16 lg:py-20">
+      <div class="container mx-auto px-4 sm:px-6">
+        <h2
+          class="section-title text-3xl sm:text-4xl font-bold text-center mb-8 sm:mb-12"
+        >
+          About Me
+        </h2>
+        <div
+          class="about-content grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-8 lg:gap-16 items-start"
+        >
+          <div class="about-text text-sm sm:text-base leading-relaxed mb-8">
+            <p class="mb-4">
+              I'm Gohar — a frontend-focused developer who enjoys turning
+              complex ideas into delightful interfaces. I specialize in
+              accessible, responsive UI and small performance optimizations that
+              make applications feel faster.
+            </p>
+
+            <div class="skill-chips mt-6">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">React</span>
+              <span class="chip">Svelte</span>
+              <span class="chip">Firebase</span>
+              <span class="chip">UX</span>
+            </div>
+
+            <h4 class="mt-8 mb-3 font-semibold">Selected Timeline</h4>
+            <ol class="timeline">
+              <li>
+                <strong>2024</strong> — Internship: built UI components and
+                worked on cross-browser bugs.
+              </li>
+              <li>
+                <strong>2023</strong> — Freelance: small business websites and
+                landing pages.
+              </li>
+              <li>
+                <strong>2022</strong> — Learning & projects: focused on frontend
+                fundamentals.
+              </li>
+            </ol>
+          </div>
+
+          <!-- Sidebar quick stats & contact -->
+          <aside class="about-stats">
+            <div class="stat-card bg-white p-6 rounded-lg shadow-md mb-6">
+              <h3 class="stat-number text-3xl font-bold mb-1" data-target="24">
+                24
+              </h3>
+              <p class="text-sm text-gray-600">Projects</p>
+            </div>
+            <div class="stat-card bg-white p-6 rounded-lg shadow-md mb-6">
+              <h3 class="stat-number text-3xl font-bold mb-1" data-target="18">
+                18
+              </h3>
+              <p class="text-sm text-gray-600">Clients</p>
+            </div>
+            <div class="stat-card bg-white p-6 rounded-lg shadow-md">
+              <h3 class="stat-number text-3xl font-bold mb-1" data-target="1">
+                1
+              </h3>
+              <p class="text-sm text-gray-600">Years</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects bg-white py-12 sm:py-16 lg:py-20">
+      <div class="container mx-auto px-4 sm:px-6">
+        <h2
+          class="section-title text-3xl sm:text-4xl font-bold text-center mb-8 sm:mb-12"
+        >
+          My Projects
+        </h2>
+        <div
+          class="projects-grid grid gap-8 sm:gap-10 grid-cols-1 lg:grid-cols-2"
+        >
+          <!-- Case Study Card -->
+          <article
+            class="case-card bg-white rounded-xl shadow-lg overflow-hidden"
+          >
+            <div
+              class="case-hero bg-gradient-to-r from-teal-400 to-amber-300 p-6 text-white"
+            >
+              <h3 class="text-xl font-bold">Recipe Finder — Case Study</h3>
+              <p class="mt-2 text-sm opacity-90">
+                Search, filter and save recipes with a friendly UI.
+              </p>
+            </div>
+            <div class="p-6">
+              <ul class="mb-4 text-sm text-gray-700 space-y-2">
+                <li>• Implemented fast client-side search with debouncing.</li>
+                <li>• Built a compact favorites system with Firebase.</li>
+              </ul>
+              <div class="flex items-center justify-between">
+                <div class="flex gap-2">
+                  <span class="badge">Vue</span>
+                  <span class="badge">Firebase</span>
+                  <span class="badge">UX</span>
+                </div>
+                <a href="#" class="btn-view">View Case</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case Study Card -->
+          <article
+            class="case-card bg-white rounded-xl shadow-lg overflow-hidden"
+          >
+            <div
+              class="case-hero bg-gradient-to-r from-teal-400 to-amber-300 p-6 text-white"
+            >
+              <h3 class="text-xl font-bold">Fitness Tracker — Case Study</h3>
+              <p class="mt-2 text-sm opacity-90">
+                Mobile-first tracker with calendar sync and charts.
+              </p>
+            </div>
+            <div class="p-6">
+              <ul class="mb-4 text-sm text-gray-700 space-y-2">
+                <li>
+                  • Offline-first storage using SQLite for local sessions.
+                </li>
+                <li>• Simple OAuth login and progress visualizations.</li>
+              </ul>
+              <div class="flex items-center justify-between">
+                <div class="flex gap-2">
+                  <span class="badge">React Native</span>
+                  <span class="badge">SQLite</span>
+                </div>
+                <a href="#" class="btn-view">View Case</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section
+      data-aos="fade-right"
+      id="contact"
+      class="bg-gray-50 py-12 sm:py-16 lg:py-20"
+    >
+      <div class="container mx-auto px-4 sm:px-6 max-w-7xl">
+        <h2
+          class="text-3xl sm:text-4xl font-extrabold text-center text-gray-900 mb-12 sm:mb-16"
+        >
+          Get In Touch
+        </h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 sm:gap-16 lg:gap-20">
+          <!-- Contact Info (redesigned) -->
+          <div>
+            <div class="contact-grid">
+              <div class="contact-card">
+                <div class="card-icon bg-teal-600 text-white">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <h4>Email</h4>
+                <p class="muted">goharusman2004@gmail.com</p>
+              </div>
+
+              <div class="contact-card">
+                <div class="card-icon bg-amber-600 text-white">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <h4>Phone</h4>
+                <p class="muted">+92 3137851009</p>
+              </div>
+
+              <div class="contact-card">
+                <div class="card-icon bg-slate-700 text-white">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h4>Office</h4>
+                <p class="muted">Approach Road,Gujranwala, PK</p>
+              </div>
+            </div>
+            <div class="social-row mt-6">
+              <a
+                href="https://github.com/Gohar-Usman-Chohan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill github"
+                >GitHub</a
+              >
+              <a
+                href="https://www.linkedin.com/in/gohar-usman-bab0a8362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill linkedin"
+                >LinkedIn</a
+              >
+              <a
+                href="https://www.instagram.com/_gohar_usman?igsh=Z2drMHgxczNrbTRr"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill insta"
+                >Instagram</a
+              >
+            </div>
+          </div>
+
+          <!-- Contact Form (updated look) -->
+          <form
+            class="contact-form"
+            id="contact-form"
+            novalidate
+            aria-label="Contact form"
+          >
+            <div class="form-row">
+              <input
+                type="text"
+                name="name"
+                placeholder="Full name"
+                required
+                aria-label="Full name"
+              />
+              <input
+                type="email"
+                name="email"
+                placeholder="Email address"
+                required
+                aria-label="Email address"
+              />
+            </div>
+            <input
+              type="text"
+              name="subject"
+              placeholder="Subject"
+              required
+              aria-label="Subject"
+            />
+            <textarea
+              name="message"
+              placeholder="Write your message..."
+              rows="6"
+              required
+              aria-label="Message"
+            ></textarea>
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Send Request</button>
+              <span class="helper muted"
+                >We usually reply within 48 hours.</span
+              >
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (redesigned) -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">Gohar Usman</div>
+          <p class="mt-2">
+            Frontend developer focused on delightful UX and practical
+            performance.
+          </p>
+        </div>
+        <div class="footer-col footer-links">
+          <h5>Quick Links</h5>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <p>
+            Email:
+            <a href="mailto:goharusman2004@gmail.com"
+              >goharusman2004@gmail.com</a
+            >
+          </p>
+          <p>Phone: <a href="tel:+923137851009">+92 3137851009</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">Made with care • © 2025 Gohar Usman</div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      AOS.init({
+        once: false,
+        duration: 1000,
+      });
+    </script>
+  </body>
+</html>
